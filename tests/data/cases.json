@@ -1,0 +1,44 @@
+[
+  {
+    "name": "TC1 - Web App / To Do / Implement user authentication",
+    "board": "Web Application",
+    "column": "To Do",
+    "cardTitle": "Implement user authentication",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "name": "TC2 - Web App / To Do / Fix navigation bug",
+    "board": "Web Application",
+    "column": "To Do",
+    "cardTitle": "Fix navigation bug",
+    "tags": ["Bug"]
+  },
+  {
+    "name": "TC3 - Web App / In Progress / Design system updates",
+    "board": "Web Application",
+    "column": "In Progress",
+    "cardTitle": "Design system updates",
+    "tags": ["Design"]
+  },
+  {
+    "name": "TC4 - Mobile App / To Do / Push notification system",
+    "board": "Mobile Application",
+    "column": "To Do",
+    "cardTitle": "Push notification system",
+    "tags": ["Feature"]
+  },
+  {
+    "name": "TC5 - Mobile App / In Progress / Offline mode",
+    "board": "Mobile Application",
+    "column": "In Progress",
+    "cardTitle": "Offline mode",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "name": "TC6 - Mobile App / Done / App icon design",
+    "board": "Mobile Application",
+    "column": "Done",
+    "cardTitle": "App icon design",
+    "tags": ["Design"]
+  }
+]
